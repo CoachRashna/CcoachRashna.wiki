@@ -1,1 +1,1 @@
-Welcome to the CcoachRashna wiki!
+Welcome to the CoachRashna wiki!
